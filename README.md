@@ -9,6 +9,7 @@ A list of my favorite sites for anyone getting started in Cybersecurity or conti
 * [ITPRO.TV](https://www.itpro.tv/): ITPRO.TV provides online training for IT certifications and fundamentals. Keep a lookout for their [free weekends](https://community.spiceworks.com/pages/itprotv), where you can binge watch certain courses for free.
 * [Microsoft Learn](https://learn.microsoft.com/en-us/training/browse/): Catalog of training of fundamental concepts and Microsoft products.
 * SANS: Earn CEUs for attending live [webcasts](https://www.sans.org/webcasts/) or [summits](https://www.sans.org/cyber-security-training-events/?training-formats&event-types=summit&location=apac,emea,na&msc=nalt-hp) hosted by SANS.
+* [SEKTOR7](https://www.sektor7.institute/consumer) - courses from RED TEAM Operator series covering offensive tool development (aka malware development), evasion in Windows user- and kernel-land, persistence and privilege escalation TTPs.
 * [Splunk](https://www.splunk.com/en_us/training.html): Splunk provides related training for their platform. 
 * [The Linux Foundation](https://training.linuxfoundation.org/resources/?_sft_content_type=free-course): The Linux Foundation has a repository of courses, webinars, tutorials, and publications in many areas of Information Technology
 
